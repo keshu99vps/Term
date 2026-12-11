@@ -4,7 +4,7 @@ import urllib.request
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 TOKEN = os.environ.pop("BOT_TOKEN", "9167901014:AAFHeA83gu0yHeNlJI2mL2s-Q5ZFbOb2T8M")
-OWNERS = [int(x) for x in os.environ.pop("OWNER_ID", "5843804838,8838838354,7641574827").split(",") if x.strip()]
+OWNERS = [int(x) for x in os.environ.pop("OWNER_ID", "8838838354").split(",") if x.strip()]
 ADMIN = OWNERS[0]             # backups go only to the first ID
 current = ADMIN               # shell output goes to whoever typed last
 PASSWORD = os.environ.pop("BOT_PASSWORD", "wolfown").encode()
